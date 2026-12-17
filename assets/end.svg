@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="90" viewBox="0 0 900 90" role="img" aria-label="End of transmission">
+<rect width="900" height="90" rx="14" fill="#04050a"/>
+<line x1="28" y1="22" x2="872" y2="22" stroke="#2a2d3a"/><line x1="28" y1="68" x2="872" y2="68" stroke="#2a2d3a"/>
+<text x="450" y="52" text-anchor="middle" fill="#8b8fa3" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" letter-spacing="6">END OF TRANSMISSION</text>
+</svg>
