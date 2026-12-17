@@ -17,8 +17,8 @@ LANG_FIELDS = "languages(first:10, orderBy:{field:SIZE, direction:DESC}){ edges{
 QUERY = """
 query($login:String!){ user(login:$login){
   createdAt
-  allRepos: repositories(ownerAffiliation:OWNER, privacy:PUBLIC){ totalCount }
-  repositories(ownerAffiliation:OWNER, privacy:PUBLIC, isFork:false, first:100){
+  allRepos: repositories(ownerAffiliations:OWNER, privacy:PUBLIC){ totalCount }
+  repositories(ownerAffiliations:OWNER, privacy:PUBLIC, isFork:false, first:100){
     nodes{ stargazerCount %(L)s }
   }
   contributionsCollection{
